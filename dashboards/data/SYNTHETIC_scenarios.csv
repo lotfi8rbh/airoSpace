@@ -1,0 +1,6 @@
+scenario,effective_h_per_week,backlog_after_horizon_h
+Today,88.2000,273.6000
+Cut downtime by half,102.8034,98.3594
+Performance +5 points,93.5898,208.9223
+Add a 3rd shift (x1.5 hours),132.3000,0.0000
+Cut downtime by half + performance +5,109.0856,50.4008
