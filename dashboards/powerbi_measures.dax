@@ -1,0 +1,28 @@
+// SYNTHETIC DATA - generated for demo.
+// Load SYNTHETIC_kpi_summary, SYNTHETIC_kpi_weekly and SYNTHETIC_capacity_forecast,
+// then create each measure with "New measure".
+
+Bottleneck =
+CALCULATE ( SELECTEDVALUE ( SYNTHETIC_kpi_summary[work_center_id] ), SYNTHETIC_kpi_summary[rank] = 1 )
+
+Bottleneck OEE =
+CALCULATE ( MAX ( SYNTHETIC_kpi_summary[oee] ), SYNTHETIC_kpi_summary[rank] = 1 )
+
+Bottleneck Utilisation =
+CALCULATE ( MAX ( SYNTHETIC_kpi_summary[utilisation] ), SYNTHETIC_kpi_summary[rank] = 1 )
+
+Required Hours = SUM ( SYNTHETIC_capacity_forecast[required_h] )
+
+Effective Hours = SUM ( SYNTHETIC_capacity_forecast[effective_h] )
+
+// Backlog at the last week in the current filter context (spare hours are not stored)
+Capacity Gap Hours =
+VAR LastWeek = MAX ( SYNTHETIC_capacity_forecast[week_start] )
+RETURN
+    CALCULATE (
+        SUM ( SYNTHETIC_capacity_forecast[backlog_h] ),
+        SYNTHETIC_capacity_forecast[week_start] = LastWeek
+    )
+
+Bottleneck Gap Hours =
+CALCULATE ( [Capacity Gap Hours], TREATAS ( { [Bottleneck] }, SYNTHETIC_capacity_forecast[work_center_id] ) )

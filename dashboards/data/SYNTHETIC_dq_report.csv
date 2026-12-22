@@ -1,0 +1,29 @@
+check_name,record_id,detail
+missing_timestamp,EV-000018,start_time or end_time is empty
+missing_timestamp,EV-000082,start_time or end_time is empty
+missing_timestamp,EV-000131,start_time or end_time is empty
+missing_timestamp,EV-000159,start_time or end_time is empty
+missing_timestamp,EV-000198,start_time or end_time is empty
+missing_timestamp,EV-000284,start_time or end_time is empty
+missing_timestamp,EV-000352,start_time or end_time is empty
+missing_timestamp,EV-000409,start_time or end_time is empty
+missing_timestamp,EV-000558,start_time or end_time is empty
+missing_timestamp,EV-000603,start_time or end_time is empty
+missing_timestamp,EV-000670,start_time or end_time is empty
+missing_timestamp,EV-000750,start_time or end_time is empty
+missing_timestamp,EV-000773,start_time or end_time is empty
+missing_timestamp,EV-000790,start_time or end_time is empty
+missing_timestamp,EV-000796,start_time or end_time is empty
+missing_timestamp,EV-000983,start_time or end_time is empty
+missing_timestamp,EV-001065,start_time or end_time is empty
+missing_timestamp,EV-001110,start_time or end_time is empty
+missing_timestamp,EV-001219,start_time or end_time is empty
+negative_duration,EV-000268,end_time is before start_time
+negative_duration,EV-000965,end_time is before start_time
+negative_duration,EV-001186,end_time is before start_time
+negative_duration,EV-001240,end_time is before start_time
+orphan_event,EV-900001,order PO-99001 does not exist in ERP
+orphan_event,EV-900002,order PO-99002 does not exist in ERP
+orphan_event,EV-900003,order PO-99003 does not exist in ERP
+orphan_event,EV-900004,order PO-99004 does not exist in ERP
+orphan_event,EV-900005,order PO-99005 does not exist in ERP

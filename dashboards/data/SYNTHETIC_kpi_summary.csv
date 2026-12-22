@@ -1,0 +1,6 @@
+work_center_id,availability,performance,quality,oee,utilisation,avg_queue_h,downtime_h,rank,is_bottleneck,longest_queue,first_pass_yield,scrap_rate
+CMP,0.7512,0.8182,0.8968,0.5513,0.9749,87.9999,310.4167,1,True,True,0.9255,0.0319
+WLD,0.8673,0.9006,0.9038,0.7060,0.7271,5.9809,123.4667,2,False,False,0.9554,0.0255
+CNC,0.8751,0.8984,0.9792,0.7699,0.6737,2.6443,161.5333,3,False,False,0.9706,0.0065
+ASM,0.8990,0.9030,0.9450,0.7671,0.6288,17.4734,60.9833,4,False,False,0.9624,0.0145
+NDT,0.8756,0.9020,0.9685,0.7649,0.6143,3.2892,48.9167,5,False,False,0.9656,0.0178
